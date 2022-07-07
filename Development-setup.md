@@ -11,8 +11,16 @@ Name for development package starts with `org.rodinp.dev.`.
 
 ### Installing Maven
 
+Linux:
+
 ```bash
 sudo apt install maven
+```
+
+Mac:
+
+```bash
+brew install maven
 ```
 
 ### Set up development libraries
