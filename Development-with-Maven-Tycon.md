@@ -1,5 +1,12 @@
 # Set up development environment
 
+## Preparing development packages
+
+Download Rodin development package from: https://sourceforge.net/projects/rodin-b-sharp/files/CoreRodinPlatform/
+
+Name for development package starts with `org.rodinp.dev.`.
+
+
 ## Set up build environment
 
 ### Installing Maven
@@ -11,7 +18,7 @@ sudo apt install maven
 ### Set up development libraries
 
 1. Download Rodin plugin development environment - jar files that builds Rodin itself.
-1. Placed inside of `/var/tmp`.
+1. Place Rodin development package inside of `/var/tmp` as archive file.
 1. `pom.xml` in root folder of project need update project property named `rodinTargetSiteUrl` to contain correct name of Rodin development package. Other solution is to modify build command in `/vscode/tasks.json` by adding `-DrodinTargetSiteUrl=` with absolute location to Rodin development libraries.
 
 ### Building plugin
@@ -24,4 +31,24 @@ mvn -Dtycho.localArtifacts=ignore\
     clean package
 ```
 
-## Set up development enviornment for Eclipse
+## Set up development environment for Eclipse
+
+> This documentation is for using Eclipse IDE for RCP and RAP development. At current moment best version to
+  work with is 2021-12 (4.22.0). 
+
+> Tested using Rodin development packages for Rodin 3.6 
+
+To add target platform in Eclipse:
+
+1. Windows → Preferences → Plugin-in Development → Target Platform
+1. Add
+1. Keep selection ”From nothing”
+1. Next
+1. Add name as example ”Rodin 3.6”
+1. In current opened tab (”Location”) click on button ”Add”
+1. Select ”Software Site”
+1. Add → Archive → Select archive file from system → write name like ”Rodin 3.6” →
+1. Add
+1. Select category listed and press ”Finish”
+1. Press ”Finish”
+1. Select freshly created target platform and press ”Apply and close”
