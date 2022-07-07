@@ -2,7 +2,7 @@
 
 ## Preparing development packages
 
-Download Rodin development package from: https://sourceforge.net/projects/rodin-b-sharp/files/CoreRodinPlatform/
+Download Rodin development package from: https://sourceforge.net/projects/rodin-b-sharp/files/Core_Rodin_Platform/
 
 Name for development package starts with `org.rodinp.dev.`.
 
