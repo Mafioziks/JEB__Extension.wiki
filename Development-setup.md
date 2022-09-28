@@ -39,6 +39,10 @@ mvn -Dtycho.localArtifacts=ignore\
     clean package
 ```
 
+### Updating verison of plugin
+
+In github versioning works fine using version number taken from tag number. But locally for changing version number need to update version number in `MANIFEST.MF` and in `pom.xml` file that is located in root folder where version number is placed in `properties/plugin.version.number`.
+
 ## Set up development environment for Eclipse
 
 > This documentation is for using Eclipse IDE for RCP and RAP development. At current moment best version to
